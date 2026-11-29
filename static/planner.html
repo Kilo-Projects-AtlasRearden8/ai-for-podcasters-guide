@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Printable Planner &mdash; AI for Podcasters</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.6; color: #1a1a1a; max-width: 760px; margin: 0 auto; padding: 20px; background: #ffffff; }
+  header { border-bottom: 2px solid #cbd5e1; padding-bottom: 16px; margin-bottom: 24px; }
+  h1 { font-size: 1.75rem; margin: 0 0 8px 0; color: #0f172a; }
+  h2 { font-size: 1.25rem; margin-top: 24px; color: #0f172a; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+  p { margin: 0 0 14px 0; }
+  a { color: #2563eb; text-decoration: underline; }
+  .back { display: inline-block; margin-bottom: 16px; color: #475569; text-decoration: underline; }
+  .back:hover { color: #0f172a; }
+  .print-only { display: none; }
+  @media print {
+    body { background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .no-print { display: none; }
+    .print-only { display: block; }
+    .noprint { display: none !important; }
+  }
+  ul { margin: 8px 0 14px 0; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .card { border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px; margin: 18px 0; background: #f8fafc; }
+  .card h3 { margin-top: 0; font-size: 1.1rem; color: #0f172a; }
+  .checkbox { display: inline-block; width: 14px; height: 14px; border: 1.5px solid #0f172a; border-radius: 3px; margin-right: 8px; vertical-align: middle; }
+  @media print { .checkbox { border: 1.5px solid #000; } }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 0.9em; color: #475569; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Printable Planner</h1>
+  <p style="margin:0; color:#475569;">AI for Podcasters &mdash; Asdale Dynamics, LLC</p>
+</header>
+
+<a href="index.html" class="back noprint">&larr; Back to site</a>
+
+<p>Print this page and fill it in by hand before every episode. Consistency is
+what grows a podcast &mdash; listeners come back when they know when to expect
+a new episode.</p>
+
+<div class="card">
+  <h2>Episode planner</h2>
+  <p><strong>Episode title:</strong> _______________________________________________</p>
+  <p><strong>Episode number:</strong> ________&nbsp;&nbsp;<strong>Release date:</strong> _______________</p>
+  <p><strong>Guest (if any):</strong> ______________________________________________</p>
+  <p><strong>Recording date:</strong> _______________</p>
+
+  <h3>Before you record</h3>
+  <ul>
+    <li><span class="checkbox"></span> Topic and hook chosen</li>
+    <li><span class="checkbox"></span> Guest invited and confirmed (if applicable)</li>
+    <li><span class="checkbox"></span> Recording space quiet and ready</li>
+    <li><span class="checkbox"></span> Microphone and headphones tested</li>
+    <li><span class="checkbox"></span> Backup recording plan (phone app, etc.)</li>
+  </ul>
+
+  <h3>After you record</h3>
+  <ul>
+    <li><span class="checkbox"></span> Audio file saved as MP3 or WAV</li>
+    <li><span class="checkbox"></span> File backed up to a drive or cloud you control</li>
+    <li><span class="checkbox"></span> Transcript created with Whisper (local, private)</li>
+    <li><span class="checkbox"></span> Show notes drafted with Ollama (local, private)</li>
+    <li><span class="checkbox"></span> Chapter timestamps created and checked</li>
+    <li><span class="checkbox"></span> Show notes edited in your own voice</li>
+    <li><span class="checkbox"></span> Anchor social post written</li>
+    <li><span class="checkbox"></span> 3&ndash;4 short social posts sliced from anchor</li>
+    <li><span class="checkbox"></span> Email newsletter drafted</li>
+  </ul>
+
+  <h3>Publish</h3>
+  <ul>
+    <li><span class="checkbox"></span> Episode uploaded to podcast host</li>
+    <li><span class="checkbox"></span> Show notes and transcript in episode description</li>
+    <li><span class="checkbox"></span> Chapter file uploaded (if host supports it)</li>
+    <li><span class="checkbox"></span> Anchor post published (release day)</li>
+    <li><span class="checkbox"></span> Short posts scheduled across the week</li>
+    <li><span class="checkbox"></span> Email newsletter sent</li>
+  </ul>
+
+  <h3>Review (one week after release)</h3>
+  <ul>
+    <li><span class="checkbox"></span> How many listens did the episode get?</li>
+    <li><span class="checkbox"></span> What did listeners say?</li>
+    <li><span class="checkbox"></span> What would I do differently next time?</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>Privacy checklist (never skip)</h2>
+  <p>Before you use any AI tool with your podcast, ask:</p>
+  <ul>
+    <li><span class="checkbox"></span> Does this tool run on my computer, or does it upload my audio?</li>
+    <li><span class="checkbox"></span> Do I need to create an account or enter a credit card?</li>
+    <li><span class="checkbox"></span> Is there a clear privacy policy saying my data is not used to train models?</li>
+    <li><span class="checkbox"></span> If unsure, do I use a local tool instead (Ollama, Whisper)?</li>
+  </ul>
+  <p><strong>Rule:</strong> If a tool asks you to upload your private recording to use it, do not use it. Choose a local alternative.</p>
+</div>
+
+<div class="card noprint">
+  <h2>Where local AI fits in your workflow</h2>
+  <table style="width:100%; border-collapse: collapse; font-size: 0.9em;">
+    <thead>
+      <tr style="text-align:left;">
+        <th style="border-bottom:1px solid #cbd5e1; padding:6px;">Step</th>
+        <th style="border-bottom:1px solid #cbd5e1; padding:6px;">Tool</th>
+        <th style="border-bottom:1px solid #cbd5e1; padding:6px;">Runs where</th>
+        <th style="border-bottom:1px solid #cbd5e1; padding:6px;">Private?</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Transcript</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Whisper / faster-whisper</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Your computer</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Yes</td></tr>
+      <tr><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Show notes</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Ollama</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Your computer</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Yes</td></tr>
+      <tr><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Timestamps</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Ollama</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Your computer</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Yes</td></tr>
+      <tr><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Promo posts</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Ollama</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Your computer</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Yes</td></tr>
+      <tr><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Publishing</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Your podcast host</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">The web</td><td style="border-bottom:1px solid #e2e8f0; padding:6px;">Episode is public</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<footer class="print-only">
+  <p><strong>Credit:</strong> Created and maintained by Asdale Dynamics, LLC.</p>
+  <p>MIT License. Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+</footer>
+
+</body>
+</html>

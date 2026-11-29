@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Promo Posts from One Episode &mdash; AI for Podcasters</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.6; color: #1a1a1a; max-width: 760px; margin: 0 auto; padding: 20px; background: #ffffff; }
+  header { border-bottom: 2px solid #cbd5e1; padding-bottom: 16px; margin-bottom: 24px; }
+  h1 { font-size: 1.75rem; margin: 0 0 8px 0; color: #0f172a; }
+  h2 { font-size: 1.25rem; margin-top: 24px; color: #0f172a; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+  p { margin: 0 0 14px 0; }
+  a { color: #2563eb; text-decoration: underline; }
+  .back { display: inline-block; margin-bottom: 16px; color: #475569; text-decoration: underline; }
+  .back:hover { color: #0f172a; }
+  .card { border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px; margin: 18px 0; background: #f8fafc; }
+  .card h3 { margin-top: 0; font-size: 1.1rem; color: #0f172a; }
+  code { background: #eef2f7; padding: 2px 6px; border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+  pre { background: #eef2f7; padding: 12px; border-radius: 6px; overflow-x: auto; font-size: 0.9em; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 0.9em; color: #475569; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Promo Posts from One Episode</h1>
+  <p style="margin:0; color:#475569;">AI for Podcasters &mdash; Asdale Dynamics, LLC</p>
+</header>
+
+<a href="index.html" class="back">&larr; Back to site</a>
+
+<p>One episode can become many social posts. With free local AI, you can turn a
+single transcript into promo posts for BlueSky, Mastodon, Threads, and your
+email newsletter &mdash; all in about ten minutes.</p>
+
+<div class="card">
+  <h2>Step 1: Choose one hook</h2>
+  <p>Pick the most interesting moment from your transcript &mdash; a surprising
+  fact, a funny story, or a useful tip. Copy one or two paragraphs around it.</p>
+</div>
+
+<div class="card">
+  <h2>Step 2: Write one anchor post</h2>
+  <p>Write a 2&ndash;3 paragraph post that tells the hook in plain English,
+  includes what happened, why it matters, a link to the episode, and a call to
+  action.</p>
+  <pre><code>ollama run llama3.2:3b "Write a warm, plain-English social media post about this podcast episode moment. Include a hook, a short explanation, a link to the episode, and a call to action. Keep it under 250 words.
+
+HOOK: PASTE_YOUR_HOOK_HERE
+LINK: https://yourpodcast.com/episode-1"</code></pre>
+</div>
+
+<div class="card">
+  <h2>Step 3: Slice into shorter posts</h2>
+  <p>Create 3&ndash;4 shorter posts for BlueSky/Mastodon (under 280 chars),
+  Threads (one sentence + question + link), and email (a longer version with a
+  read-more link).</p>
+</div>
+
+<div class="card">
+  <h2>Step 4: Schedule across the week</h2>
+  <ul>
+    <li>Release day: anchor post + one short post</li>
+    <li>Day 2: a different short post</li>
+    <li>Day 4: email newsletter</li>
+    <li>Day 7: reminder post</li>
+  </ul>
+</div>
+
+<p>Read every post out loud before publishing. If it does not sound like you,
+rewrite it. Listeners follow people, not bots.</p>
+
+<p>Privacy: Ollama runs locally. Your drafts never leave your computer.</p>
+
+<p>Next: <a href="planner.html">Printable Planner</a> &middot;
+<a href="../docs/03-promo-posts.md">Read markdown version</a></p>
+
+<footer>
+  <p><strong>Credit:</strong> Created and maintained by Asdale Dynamics, LLC.</p>
+  <p>MIT License. Copyright (c) 2026 Asdale Dynamics, LLC. See <a href="../LICENSE">LICENSE</a>.</p>
+</footer>
+
+</body>
+</html>

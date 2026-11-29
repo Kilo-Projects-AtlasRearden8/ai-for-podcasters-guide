@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Timestamps &amp; Transcripts &mdash; AI for Podcasters</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.6; color: #1a1a1a; max-width: 760px; margin: 0 auto; padding: 20px; background: #ffffff; }
+  header { border-bottom: 2px solid #cbd5e1; padding-bottom: 16px; margin-bottom: 24px; }
+  h1 { font-size: 1.75rem; margin: 0 0 8px 0; color: #0f172a; }
+  h2 { font-size: 1.25rem; margin-top: 24px; color: #0f172a; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+  p { margin: 0 0 14px 0; }
+  a { color: #2563eb; text-decoration: underline; }
+  .back { display: inline-block; margin-bottom: 16px; color: #475569; text-decoration: underline; }
+  .back:hover { color: #0f172a; }
+  .card { border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px; margin: 18px 0; background: #f8fafc; }
+  .card h3 { margin-top: 0; font-size: 1.1rem; color: #0f172a; }
+  code { background: #eef2f7; padding: 2px 6px; border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+  pre { background: #eef2f7; padding: 12px; border-radius: 6px; overflow-x: auto; font-size: 0.9em; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 0.9em; color: #475569; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Timestamps &amp; Transcripts</h1>
+  <p style="margin:0; color:#475569;">AI for Podcasters &mdash; Asdale Dynamics, LLC</p>
+</header>
+
+<a href="index.html" class="back">&larr; Back to site</a>
+
+<p>Timestamps (chapters) let listeners jump to the part of your episode they
+care about. A transcript makes your episode accessible and helps it show up in
+search results. Both are free to create with local AI tools.</p>
+
+<div class="card">
+  <h2>Step 1: Create a transcript</h2>
+  <pre><code>whisper my-episode.mp3 --model base --language English --output_format txt</code></pre>
+  <p>This creates <code>my-episode.txt</code>. For a timestamped subtitle file:</p>
+  <pre><code>whisper my-episode.mp3 --model base --language English --output_format srt</code></pre>
+  <p>Whisper runs locally &mdash; your audio never leaves your computer.</p>
+</div>
+
+<div class="card">
+  <h2>Step 2: Turn the transcript into chapter timestamps</h2>
+  <p>Copy your transcript and run Ollama:</p>
+  <pre><code>ollama run llama3.2:3b "You are a podcast editor. Read this transcript and create chapter timestamps. For each chapter, give the start time in MM:SS format and a short plain-English title. Aim for 6&ndash;10 chapters. Format each chapter as:
+
+MM:SS - Title
+
+PASTE_TRANSCRIPT_HERE"</code></pre>
+  <p>Save the result as <code>chapters-episode-1.txt</code> and check each timestamp against your audio.</p>
+</div>
+
+<div class="card">
+  <h2>Step 3: Publish the transcript</h2>
+  <p>Paste the full transcript into your podcast website's show notes, upload
+  the <code>.srt</code> file to YouTube if you post video versions, or add a
+  "Read the transcript" link on your episode page.</p>
+</div>
+
+<p>Privacy: Whisper and Ollama run locally. Nothing is uploaded.</p>
+
+<p>Next: <a href="promo-posts.html">Promo Posts</a> &middot;
+<a href="../docs/02-timestamps-transcripts.md">Read markdown version</a></p>
+
+<footer>
+  <p><strong>Credit:</strong> Created and maintained by Asdale Dynamics, LLC.</p>
+  <p>MIT License. Copyright (c) 2026 Asdale Dynamics, LLC. See <a href="../LICENSE">LICENSE</a>.</p>
+</footer>
+
+</body>
+</html>

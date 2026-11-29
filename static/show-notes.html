@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Show Notes with Free AI &mdash; AI for Podcasters</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.6; color: #1a1a1a; max-width: 760px; margin: 0 auto; padding: 20px; background: #ffffff; }
+  header { border-bottom: 2px solid #cbd5e1; padding-bottom: 16px; margin-bottom: 24px; }
+  h1 { font-size: 1.75rem; margin: 0 0 8px 0; color: #0f172a; }
+  h2 { font-size: 1.25rem; margin-top: 24px; color: #0f172a; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+  p { margin: 0 0 14px 0; }
+  a { color: #2563eb; text-decoration: underline; }
+  .back { display: inline-block; margin-bottom: 16px; color: #475569; text-decoration: underline; }
+  .back:hover { color: #0f172a; }
+  .card { border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px; margin: 18px 0; background: #f8fafc; }
+  .card h3 { margin-top: 0; font-size: 1.1rem; color: #0f172a; }
+  code { background: #eef2f7; padding: 2px 6px; border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+  pre { background: #eef2f7; padding: 12px; border-radius: 6px; overflow-x: auto; font-size: 0.9em; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.9em; }
+  th, td { border-bottom: 1px solid #e2e8f0; padding: 8px; text-align: left; }
+  .noprint { }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 0.9em; color: #475569; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Show Notes with Free AI</h1>
+  <p style="margin:0; color:#475569;">AI for Podcasters &mdash; Asdale Dynamics, LLC</p>
+</header>
+
+<a href="index.html" class="back">&larr; Back to site</a>
+
+<p>Show notes are the short summary that appears under your episode in Apple
+Podcasts, Spotify, and your podcast website. They tell listeners what the
+episode is about, who was on it, and where to find resources you mention.</p>
+
+<p>Most beginner podcasters write show notes by hand after every recording. It
+takes an hour or more per episode. Some pay an editor $50&ndash;$200 per
+episode just to write them.</p>
+
+<p>This guide shows you how to create show notes using free AI tools that run on
+your own computer. Nothing leaves your machine. No credit card required.</p>
+
+<div class="card">
+  <h2>What you need</h2>
+  <ul>
+    <li>A computer (Mac, Windows, or Linux)</li>
+    <li>Your finished audio episode (MP3 or WAV)</li>
+    <li><strong>Ollama</strong> &mdash; runs large language models on your computer</li>
+    <li><strong>Whisper</strong> or <strong>faster-whisper</strong> &mdash; turns speech into text, locally</li>
+    <li>A text editor (Notepad, TextEdit, VS Code, or Obsidian)</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>Step 0: Install the tools (do this once)</h2>
+  <h3>Install Ollama</h3>
+  <ol>
+    <li>Go to ollama.com and download Ollama for your operating system.</li>
+    <li>Install it and open the app.</li>
+    <li>In your terminal, pull a small, capable model:</li>
+  </ol>
+  <pre><code>ollama pull llama3.2:3b</code></pre>
+  <h3>Install Whisper</h3>
+  <pre><code>pip install faster-whisper</code></pre>
+  <p>Both run locally on your computer.</p>
+</div>
+
+<div class="card">
+  <h2>Step 1: Get a transcript of your episode</h2>
+  <p>Create a text transcript with Whisper:</p>
+  <pre><code>whisper my-episode.mp3 --model base --language English</code></pre>
+  <p>This creates <code>my-episode.txt</code>. Whisper runs locally &mdash; your audio never leaves your computer.</p>
+</div>
+
+<div class="card">
+  <h2>Step 2: Turn the transcript into show notes</h2>
+  <p>Copy your transcript and run Ollama with a prompt like this:</p>
+  <pre><code>ollama run llama3.2:3b "You are a friendly podcast producer. Write show notes for this podcast episode. Include: a 2&ndash;3 sentence summary, a bulleted list of key topics, any resources or links mentioned, and a short call to action. Keep the tone warm and plain English.
+
+PASTE_YOUR_TRANSCRIPT_HERE"</code></pre>
+  <p>Copy Ollama's reply into your text editor and save it as <code>show-notes-episode-1.md</code>.</p>
+</div>
+
+<div class="card">
+  <h2>Step 3: Edit for your voice</h2>
+  <p>AI gives you a first draft. Read the show notes out loud and fix anything
+  that sounds off &mdash; names, links, and tone. Add one personal sentence if
+  you want.</p>
+</div>
+
+<div class="card">
+  <h2>Step 4: Publish</h2>
+  <p>Copy your finished show notes into your podcast host's episode description
+  field. Save and publish.</p>
+</div>
+
+<table>
+  <thead>
+    <tr><th>Task</th><th>By hand</th><th>With free local AI</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Transcribe episode</td><td>1&ndash;2 hours</td><td>5&ndash;10 minutes (automatic)</td></tr>
+    <tr><td>Write show notes</td><td>30&ndash;60 minutes</td><td>5&ndash;10 minutes</td></tr>
+    <tr><td>Edit and publish</td><td>15 minutes</td><td>10 minutes</td></tr>
+    <tr><td><strong>Total per episode</strong></td><td><strong>2&ndash;3 hours</strong></td><td><strong>20&ndash;30 minutes</strong></td></tr>
+  </tbody>
+</table>
+
+<p>Next: <a href="timestamps.html">Timestamps &amp; Transcripts</a> &middot;
+<a href="../docs/01-show-notes.md">Read markdown version</a></p>
+
+<footer>
+  <p><strong>Credit:</strong> Created and maintained by Asdale Dynamics, LLC.</p>
+  <p>MIT License. Copyright (c) 2026 Asdale Dynamics, LLC. See <a href="../LICENSE">LICENSE</a>.</p>
+</footer>
+
+</body>
+</html>
